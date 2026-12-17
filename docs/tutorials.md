@@ -1,0 +1,52 @@
+# Tutorials
+
+Step by step guides to coding your @boardname@.
+
+## Tutorials
+
+```codecard
+[{
+  "name": "Brick",
+  "description": "Learn how to use the screen and the buttons",
+  "url":"/pxt-ev3/tutorials/brick",
+  "imageUrl":"/pxt-ev3/docs/static/tutorials/wake-up.png"
+}, {
+  "name": "Motors",
+  "description": "User motors to move the brick.",
+  "url":"/pxt-ev3/tutorials/motors",
+  "imageUrl":"/pxt-ev3/docs/static/tutorials/run-motors.png"
+}, {
+  "name": "Touch Sensor",
+  "description": "Use touch sensors in your robot.",
+  "url":"/pxt-ev3/tutorials/touch-sensor",
+  "imageUrl":"/pxt-ev3/docs/static/tutorials/touch-to-run.png"
+}, {
+  "name": "Color Sensor",
+  "description": "Use the color sensor to follow line or detect colors",
+  "url":"/pxt-ev3/tutorials/color-sensor",
+  "imageUrl":"/pxt-ev3/docs/static/tutorials/what-color.png"
+}, {
+  "name": "Gyro",
+  "description": "Drive straight or turn more precisely with the gyro",
+  "url":"/pxt-ev3/tutorials/gyro",
+  "imageUrl":"/pxt-ev3/docs/static/tutorials/calibrate-gyro.png"
+}, {
+  "name": "Ultrasonic Sensor",
+  "description": "Use the ultrasonic sensor to detect obstacles",
+  "url":"/pxt-ev3/tutorials/ultrasonic-sensor",
+  "imageUrl":"/pxt-ev3/docs/static/tutorials/object-near.png"
+}, {
+  "name": "Infrared Sensor",
+  "description": "Use the infrared sensor to detect objects",
+  "url":"/pxt-ev3/tutorials/infrared-sensor",
+  "imageUrl":"/pxt-ev3/docs/static/tutorials/security-alert.png"
+}]
+```
+
+## See Also
+
+[Brick tutorials](/tutorials/brick),
+[Motors tutorials](/tutorials/motors),
+[Touch sensor tutorials](/tutorials/touch-sensor),
+[Color sensor tutorials](/tutorials/color-sensor),
+[Infrared sensor tutorials](/tutorials/infrared-sensor)

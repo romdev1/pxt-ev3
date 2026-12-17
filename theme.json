@@ -1,0 +1,1250 @@
+{
+    "accentColor": "#0089BF",
+    "logoWide": true,
+    "cardLogo": "docs/static/icons/android-chrome-192x192.png",
+    "appLogo": "docs/static/icons/android-chrome-192x192.png",
+    "organization": "pxt-ev3-community",
+    "organizationText": "BrickCode – A community fork of MakeCode® EV3",
+    "organizationShortText": "BrickCode",
+    "organizationUrl": "https://github.com/pxt-ev3-community",
+    "organizationLogo": "docs/static/icons/android-chrome-192x192.png",
+    "organizationWideLogo": "docs/static/icons/android-chrome-192x192.png",
+    "homeUrl": "https://brickcode.org/",
+    "embedUrl": "https://brickcode.org/",
+    "privacyUrl": "https://github.com/pxt-ev3-community/",
+    "termsOfUseUrl": "https://github.com/pxt-ev3-community/",
+    "githubUrl": "https://github.com/pxt-ev3-community/pxt-ev3",
+    "driveDisplayName": "EV3",
+    "boardName": "LEGO® MINDSTORMS® Education EV3",
+    "copyrightText": "MICROSOFT, the Microsoft Logo, and MakeCode are registered trademarks of Microsoft Corporation. LEGO, the LEGO logo, MINDSTORMS and the MINDSTORMS EV3 logo are trademarks and/ or copyrights of the LEGO Group. ©2018 The LEGO Group. All rights reserved. This is a community maintained fork.",
+    "crowdinProject": "makecode",
+    "selectLanguage": true,
+    "defaultColorTheme": "ev3-light",
+    "highContrastColorTheme": "pxt-high-contrast",
+    "blocksCollapsing": true,
+    "highContrast": true,
+    "greenScreen": true,
+    "availableLocales": [
+        "en",
+        "de",
+        "ja",
+        "ru",
+        "zh-CN",
+        "fr",
+        "fi"
+    ],
+    "disableLiveTranslations": false,
+    "lightToc": true,
+    "docMenu": [
+        {
+            "name": "BrickCode Discussions",
+            "path": "https://github.com/orgs/pxt-ev3-community/discussions"
+        },
+        {
+            "name": "MakeCode Forum",
+            "path": "https://forum.makecode.com/"
+        },
+        {
+            "name": "Troubleshoot",
+            "path": "/troubleshoot"
+        },
+        {
+            "name": "Reference",
+            "path": "/reference"
+        }
+    ],
+    "print": true,
+    "showHomeScreen": true,
+    "useTextLogo": true,
+    "homeScreenHero": "docs/static/hero.png",
+    "invertedMenu": true,
+    "invertedMonaco": false,
+    "monacoToolbox": true,
+    "invertedToolbox": false,
+    "coloredToolbox": true,
+    "hasAudio": true,
+    "saveInMenu": true,
+    "usbHelp": [],
+    "extendEditor": true,
+    "extendFieldEditors": true,
+    "scriptManager": true,
+    "showProjectSettings": true,
+    "debugger": true,
+    "errorList": true,
+    "workspaceSearch": true,
+    "importExtensionFiles": true,
+    "allowPackageExtensions": true,
+    "addNewTypeScriptFile": true,
+    "assetEditor": {
+        "image": true
+    },
+    "monacoFieldEditors": [
+        "image-editor"
+    ],
+    "enabledFeatures": {
+        "blocksErrorList": {}
+    },
+    "experiments": [
+        "alwaysGithubItemBlocks",
+        "debugExtensionCode"
+    ],
+    "blocklyOptions": {
+        "grid": {
+            "spacing": 40,
+            "length": 2,
+            "colour": "#C6C6C6"
+        }
+    },
+    "blockColors": {
+        "basic": "#009FE3",
+        "images": "#A5A9B4",
+        "loops": "#58AB41",
+        "logic": "#1E5AA8",
+        "math": "#7396C8",
+        "variables": "#B40000",
+        "parameters": "#720012",
+        "text": "#FCAC00",
+        "advanced": "#969696",
+        "functions": "#19325A",
+        "arrays": "#901F76"
+    },
+    "blockIcons": {
+        "images": "",
+        "loops": "",
+        "logic": "",
+        "math": "",
+        "variables": "",
+        "text": "",
+        "functions": "",
+        "arrays": "",
+        "search": "",
+        "addpackage": "",
+        "advancedcollapsed": "",
+        "advancedexpanded": ""
+    },
+    "monacoColors": {
+        "editor.background": "#f9f9f9"
+    },
+    "fileNameExclusiveFilter": "[^a-zA-Z0-9_]",
+    "qrCode": false,
+    "shareFinishedTutorials": true,
+    "nameProjectFirst": true,
+    "enableTrace": true,
+    "githubEditor": true,
+    "chooseLanguageRestrictionOnNewProject": true,
+    "openProjectNewTab": true,
+    "python": true,
+    "timeMachine": true,
+    "timeMachineDiffInterval": 600000,
+    "timeMachineSnapshotInterval": 1800000,
+    "shareHomepageContent": true,
+    "pxtJsonOptions": [
+        {
+            "property": "uploadProjectFolder",
+            "label": "Project Folder (USB WebHID & Bluetooth Web Serial)",
+            "type": "input"
+        }
+    ],
+    "TOC": [
+        {
+            "name": "About",
+            "path": "/about",
+            "subitems": []
+        },
+        {
+            "name": "FAQ",
+            "path": "/faq",
+            "subitems": []
+        },
+        {
+            "name": "Projects",
+            "path": "/projects",
+            "subitems": []
+        },
+        {
+            "name": "GitHub",
+            "path": "/github",
+            "subitems": []
+        },
+        {
+            "name": "Troubleshoot",
+            "path": "/troubleshoot",
+            "subitems": []
+        },
+        {
+            "name": "EV3 Manager",
+            "path": "https://ev3manager.education.lego.com/",
+            "subitems": []
+        },
+        {
+            "name": "USB WebHID",
+            "path": "/usb",
+            "subitems": []
+        },
+        {
+            "name": "Bluetooth Web Serial",
+            "path": "/bluetooth",
+            "subitems": []
+        },
+        {
+            "name": "Forum",
+            "path": "https://forum.makecode.com",
+            "subitems": []
+        },
+        {
+            "name": "LEGO Support",
+            "path": "https://www.lego.com/service/",
+            "subitems": []
+        },
+        {
+            "name": "FIRST LEGO League",
+            "path": "/fll",
+            "subitems": []
+        },
+        {
+            "name": "Reference",
+            "path": "/reference",
+            "subitems": [
+                {
+                    "name": "Brick",
+                    "path": "/reference/brick",
+                    "subitems": [
+                        {
+                            "name": "show string",
+                            "path": "/reference/brick/show-string",
+                            "subitems": []
+                        },
+                        {
+                            "name": "show number",
+                            "path": "/reference/brick/show-number",
+                            "subitems": []
+                        },
+                        {
+                            "name": "show value",
+                            "path": "/reference/brick/show-value",
+                            "subitems": []
+                        },
+                        {
+                            "name": "show mood",
+                            "path": "/reference/brick/show-mood",
+                            "subitems": []
+                        },
+                        {
+                            "name": "show image",
+                            "path": "/reference/brick/show-image",
+                            "subitems": []
+                        },
+                        {
+                            "name": "clear line",
+                            "path": "/reference/brick/clear-line",
+                            "subitems": []
+                        },
+                        {
+                            "name": "clear lines",
+                            "path": "/reference/brick/clear-lines",
+                            "subitems": []
+                        },
+                        {
+                            "name": "clear screen",
+                            "path": "/reference/brick/clear-screen",
+                            "subitems": []
+                        },
+                        {
+                            "name": "show ports",
+                            "path": "/reference/brick/show-ports",
+                            "subitems": []
+                        },
+                        {
+                            "name": "on event",
+                            "path": "/reference/brick/button/on-event",
+                            "subitems": []
+                        },
+                        {
+                            "name": "is pressed",
+                            "path": "/reference/brick/button/is-pressed",
+                            "subitems": []
+                        },
+                        {
+                            "name": "was pressed",
+                            "path": "/reference/brick/button/was-pressed",
+                            "subitems": []
+                        },
+                        {
+                            "name": "pause until",
+                            "path": "/reference/brick/button/pause-until",
+                            "subitems": []
+                        },
+                        {
+                            "name": "set light",
+                            "path": "/reference/brick/set-status-light",
+                            "subitems": []
+                        },
+                        {
+                            "name": "battery level",
+                            "path": "/reference/brick/battery-level",
+                            "subitems": []
+                        }
+                    ]
+                },
+                {
+                    "name": "Motors",
+                    "path": "/reference/motors",
+                    "subitems": [
+                        {
+                            "name": "run",
+                            "path": "/reference/motors/motor/run",
+                            "subitems": []
+                        },
+                        {
+                            "name": "stop",
+                            "path": "/reference/motors/motor/stop",
+                            "subitems": []
+                        },
+                        {
+                            "name": "reset",
+                            "path": "/reference/motors/motor/reset",
+                            "subitems": []
+                        },
+                        {
+                            "name": "set brake",
+                            "path": "/reference/motors/motor/set-brake",
+                            "subitems": []
+                        },
+                        {
+                            "name": "set inverted",
+                            "path": "/reference/motors/motor/set-inverted",
+                            "subitems": []
+                        },
+                        {
+                            "name": "set regulated",
+                            "path": "/reference/motors/motor/set-regulated",
+                            "subitems": []
+                        },
+                        {
+                            "name": "tank",
+                            "path": "/reference/motors/synced/tank",
+                            "subitems": []
+                        },
+                        {
+                            "name": "steer",
+                            "path": "/reference/motors/synced/steer",
+                            "subitems": []
+                        },
+                        {
+                            "name": "angle",
+                            "path": "/reference/motors/motor/angle",
+                            "subitems": []
+                        },
+                        {
+                            "name": "speed",
+                            "path": "/reference/motors/motor/speed",
+                            "subitems": []
+                        },
+                        {
+                            "name": "clear counts",
+                            "path": "/reference/motors/motor/clear-counts",
+                            "subitems": []
+                        },
+                        {
+                            "name": "stop all motors",
+                            "path": "/reference/motors/stop-all",
+                            "subitems": []
+                        }
+                    ]
+                },
+                {
+                    "name": "Sensors",
+                    "path": "/reference/sensors",
+                    "subitems": [
+                        {
+                            "name": "Touch",
+                            "path": "/reference/sensors/touch-sensor",
+                            "subitems": [
+                                {
+                                    "name": "on event",
+                                    "path": "/reference/sensors/touch-sensor/on-event",
+                                    "subitems": []
+                                },
+                                {
+                                    "name": "pause until",
+                                    "path": "/reference/sensors/touch-sensor/pause-until",
+                                    "subitems": []
+                                },
+                                {
+                                    "name": "is pressed",
+                                    "path": "/reference/sensors/touch-sensor/is-pressed",
+                                    "subitems": []
+                                },
+                                {
+                                    "name": "was pressed",
+                                    "path": "/reference/sensors/touch-sensor/was-pressed",
+                                    "subitems": []
+                                }
+                            ]
+                        },
+                        {
+                            "name": "Gyro",
+                            "path": "/reference/sensors/gyro",
+                            "subitems": [
+                                {
+                                    "name": "angle",
+                                    "path": "/reference/sensors/gyro/angle",
+                                    "subitems": []
+                                },
+                                {
+                                    "name": "rate",
+                                    "path": "/reference/sensors/gyro/rate",
+                                    "subitems": []
+                                },
+                                {
+                                    "name": "reset",
+                                    "path": "/reference/sensors/gyro/reset",
+                                    "subitems": []
+                                }
+                            ]
+                        },
+                        {
+                            "name": "Ultrasonic",
+                            "path": "/reference/sensors/ultrasonic",
+                            "subitems": [
+                                {
+                                    "name": "on event",
+                                    "path": "/reference/sensors/ultrasonic/on-event",
+                                    "subitems": []
+                                },
+                                {
+                                    "name": "distance",
+                                    "path": "/reference/sensors/ultrasonic/distance",
+                                    "subitems": []
+                                },
+                                {
+                                    "name": "pause until",
+                                    "path": "/reference/sensors/ultrasonic/pause-until",
+                                    "subitems": []
+                                }
+                            ]
+                        },
+                        {
+                            "name": "Infrared",
+                            "path": "/reference/sensors/infrared",
+                            "subitems": [
+                                {
+                                    "name": "on event",
+                                    "path": "/reference/sensors/infrared/on-event",
+                                    "subitems": []
+                                },
+                                {
+                                    "name": "distance",
+                                    "path": "/reference/sensors/infrared/proximity",
+                                    "subitems": []
+                                },
+                                {
+                                    "name": "pause until",
+                                    "path": "/reference/sensors/infrared/pause-until",
+                                    "subitems": []
+                                }
+                            ]
+                        },
+                        {
+                            "name": "Infrared beacon",
+                            "path": "/reference/sensors/beacon",
+                            "subitems": [
+                                {
+                                    "name": "on event",
+                                    "path": "/reference/sensors/beacon/on-event",
+                                    "subitems": []
+                                },
+                                {
+                                    "name": "pause until",
+                                    "path": "/reference/sensors/beacon/pause-until",
+                                    "subitems": []
+                                },
+                                {
+                                    "name": "is pressed",
+                                    "path": "/reference/sensors/beacon/is-pressed",
+                                    "subitems": []
+                                },
+                                {
+                                    "name": "was pressed",
+                                    "path": "/reference/sensors/beacon/was-pressed",
+                                    "subitems": []
+                                },
+                                {
+                                    "name": "set remote channel",
+                                    "path": "/reference/sensors/beacon/set-remote-channel",
+                                    "subitems": []
+                                }
+                            ]
+                        },
+                        {
+                            "name": "Color",
+                            "path": "/reference/sensors/color-sensor",
+                            "subitems": [
+                                {
+                                    "name": "on color detected",
+                                    "path": "/reference/sensors/color-sensor/on-color-detected",
+                                    "subitems": []
+                                },
+                                {
+                                    "name": "pause until color detected",
+                                    "path": "/reference/sensors/color-sensor/pause-until-color-detected",
+                                    "subitems": []
+                                },
+                                {
+                                    "name": "on light detected",
+                                    "path": "/reference/sensors/color-sensor/on-light-detected",
+                                    "subitems": []
+                                },
+                                {
+                                    "name": "pause until light condition detected",
+                                    "path": "/reference/sensors/color-sensor/pause-until-light-detected",
+                                    "subitems": []
+                                },
+                                {
+                                    "name": "color",
+                                    "path": "/reference/sensors/color-sensor/color",
+                                    "subitems": []
+                                },
+                                {
+                                    "name": "light",
+                                    "path": "/reference/sensors/color-sensor/ambient-light",
+                                    "subitems": []
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "Music",
+                    "path": "/reference/music",
+                    "subitems": [
+                        {
+                            "name": "play sound effect",
+                            "path": "/reference/music/play-sound-effect",
+                            "subitems": []
+                        },
+                        {
+                            "name": "play sound effect until done",
+                            "path": "/reference/music/play-sound-effect-until-done",
+                            "subitems": []
+                        },
+                        {
+                            "name": "play tone",
+                            "path": "/reference/music/play-tone",
+                            "subitems": []
+                        },
+                        {
+                            "name": "ring tone",
+                            "path": "/reference/music/ring-tone",
+                            "subitems": []
+                        },
+                        {
+                            "name": "stop all sounds",
+                            "path": "/reference/music/stop-all-sounds",
+                            "subitems": []
+                        },
+                        {
+                            "name": "rest",
+                            "path": "/reference/music/rest",
+                            "subitems": []
+                        },
+                        {
+                            "name": "change tempo by",
+                            "path": "/reference/music/change-tempo-by",
+                            "subitems": []
+                        },
+                        {
+                            "name": "set tempo",
+                            "path": "/reference/music/set-tempo",
+                            "subitems": []
+                        },
+                        {
+                            "name": "note frequency",
+                            "path": "/reference/music/note-frequency",
+                            "subitems": []
+                        },
+                        {
+                            "name": "beat",
+                            "path": "/reference/music/beat",
+                            "subitems": []
+                        },
+                        {
+                            "name": "set volume",
+                            "path": "/reference/music/set-volume",
+                            "subitems": []
+                        }
+                    ]
+                },
+                {
+                    "name": "Images",
+                    "path": "/reference/images",
+                    "subitems": [
+                        {
+                            "name": "sprite image",
+                            "path": "/reference/images/sprite-image",
+                            "subitems": []
+                        },
+                        {
+                            "name": "create image",
+                            "path": "/reference/images/create",
+                            "subitems": []
+                        },
+                        {
+                            "name": "clone",
+                            "path": "/reference/images/image/clone",
+                            "subitems": []
+                        },
+                        {
+                            "name": "get dimension",
+                            "path": "/reference/images/get-dimension",
+                            "subitems": []
+                        },
+                        {
+                            "name": "draw image",
+                            "path": "/reference/brick/draw-image",
+                            "subitems": []
+                        },
+                        {
+                            "name": "draw line",
+                            "path": "/reference/images/draw-line",
+                            "subitems": []
+                        },
+                        {
+                            "name": "draw rectangle",
+                            "path": "/reference/images/draw-rect",
+                            "subitems": []
+                        },
+                        {
+                            "name": "fill rectangle",
+                            "path": "/reference/images/fill-rect",
+                            "subitems": []
+                        },
+                        {
+                            "name": "draw circle",
+                            "path": "/reference/images/draw-circle",
+                            "subitems": []
+                        },
+                        {
+                            "name": "fill circle",
+                            "path": "/reference/images/fill-circle",
+                            "subitems": []
+                        },
+                        {
+                            "name": "flip horizontally",
+                            "path": "/reference/images/image/flip-x",
+                            "subitems": []
+                        },
+                        {
+                            "name": "flip vertically",
+                            "path": "/reference/images/image/flip-y",
+                            "subitems": []
+                        },
+                        {
+                            "name": "rotated",
+                            "path": "/reference/images/image/rotated",
+                            "subitems": []
+                        },
+                        {
+                            "name": "clear",
+                            "path": "/reference/images/clear",
+                            "subitems": []
+                        }
+                    ]
+                },
+                {
+                    "name": "Control",
+                    "path": "/reference/control",
+                    "subitems": [
+                        {
+                            "name": "Timer",
+                            "path": "/reference/control/timer",
+                            "subitems": [
+                                {
+                                    "name": "seconds",
+                                    "path": "/reference/control/timer/seconds",
+                                    "subitems": []
+                                },
+                                {
+                                    "name": "millis",
+                                    "path": "/reference/control/timer/millis",
+                                    "subitems": []
+                                },
+                                {
+                                    "name": "reset",
+                                    "path": "/reference/control/timer/reset",
+                                    "subitems": []
+                                },
+                                {
+                                    "name": "pause until",
+                                    "path": "/reference/control/timer/pause-until",
+                                    "subitems": []
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "USB Serial",
+                    "path": "/reference/usb-serial",
+                    "subitems": [
+                        {
+                            "name": "connect USB serial",
+                            "path": "/reference/usb-serial/connect",
+                            "subitems": []
+                        },
+                        {
+                            "name": "disconnect USB serial",
+                            "path": "/reference/usb-serial/disconnect",
+                            "subitems": []
+                        },
+                        {
+                            "name": "USB serial connected",
+                            "path": "/reference/usb-serial/is-connected",
+                            "subitems": []
+                        },
+                        {
+                            "name": "USB serial status",
+                            "path": "/reference/usb-serial/status",
+                            "subitems": []
+                        },
+                        {
+                            "name": "USB serial device info",
+                            "path": "/reference/usb-serial/device-info",
+                            "subitems": []
+                        },
+                        {
+                            "name": "USB serial write line",
+                            "path": "/reference/usb-serial/write-line",
+                            "subitems": []
+                        },
+                        {
+                            "name": "USB serial write number",
+                            "path": "/reference/usb-serial/write-number",
+                            "subitems": []
+                        },
+                        {
+                            "name": "USB serial write value",
+                            "path": "/reference/usb-serial/write-value",
+                            "subitems": []
+                        },
+                        {
+                            "name": "USB serial write string",
+                            "path": "/reference/usb-serial/write-string",
+                            "subitems": []
+                        },
+                        {
+                            "name": "USB serial write numbers",
+                            "path": "/reference/usb-serial/write-numbers",
+                            "subitems": []
+                        },
+                        {
+                            "name": "USB serial write buffer",
+                            "path": "/reference/usb-serial/write-buffer",
+                            "subitems": []
+                        },
+                        {
+                            "name": "USB serial read line",
+                            "path": "/reference/usb-serial/read-line",
+                            "subitems": []
+                        },
+                        {
+                            "name": "USB serial read until",
+                            "path": "/reference/usb-serial/read-until",
+                            "subitems": []
+                        },
+                        {
+                            "name": "USB serial on data received",
+                            "path": "/reference/usb-serial/on-data-received",
+                            "subitems": []
+                        },
+                        {
+                            "name": "on USB serial line received",
+                            "path": "/reference/usb-serial/on-line-received",
+                            "subitems": []
+                        },
+                        {
+                            "name": "USB serial read string",
+                            "path": "/reference/usb-serial/read-string",
+                            "subitems": []
+                        },
+                        {
+                            "name": "USB serial read buffer",
+                            "path": "/reference/usb-serial/read-buffer",
+                            "subitems": []
+                        },
+                        {
+                            "name": "USB serial bytes available",
+                            "path": "/reference/usb-serial/available",
+                            "subitems": []
+                        },
+                        {
+                            "name": "clear USB serial buffer",
+                            "path": "/reference/usb-serial/clear-buffer",
+                            "subitems": []
+                        }
+                    ]
+                },
+                {
+                    "name": "Console",
+                    "path": "/reference/console",
+                    "subitems": [
+                        {
+                            "name": "log",
+                            "path": "/reference/console/log",
+                            "subitems": []
+                        },
+                        {
+                            "name": "log value",
+                            "path": "/reference/console/log-value",
+                            "subitems": []
+                        },
+                        {
+                            "name": "send to screen",
+                            "path": "/reference/console/send-to-screen",
+                            "subitems": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Blocks",
+            "path": "/blocks",
+            "subitems": [
+                {
+                    "name": "On Start",
+                    "path": "/blocks/on-start",
+                    "subitems": []
+                },
+                {
+                    "name": "Loops",
+                    "path": "/blocks/loops",
+                    "subitems": [
+                        {
+                            "name": "repeat",
+                            "path": "/blocks/loops/repeat",
+                            "subitems": []
+                        },
+                        {
+                            "name": "for",
+                            "path": "/blocks/loops/for",
+                            "subitems": []
+                        },
+                        {
+                            "name": "while",
+                            "path": "/blocks/loops/while",
+                            "subitems": []
+                        },
+                        {
+                            "name": "for of",
+                            "path": "/blocks/loops/for-of",
+                            "subitems": []
+                        }
+                    ]
+                },
+                {
+                    "name": "Logic",
+                    "path": "/blocks/logic",
+                    "subitems": [
+                        {
+                            "name": "if",
+                            "path": "/blocks/logic/if",
+                            "subitems": []
+                        },
+                        {
+                            "name": "Boolean",
+                            "path": "/blocks/logic/boolean",
+                            "subitems": []
+                        }
+                    ]
+                },
+                {
+                    "name": "Variables",
+                    "path": "/blocks/variables",
+                    "subitems": [
+                        {
+                            "name": "assign",
+                            "path": "/blocks/variables/assign",
+                            "subitems": []
+                        },
+                        {
+                            "name": "change var",
+                            "path": "/blocks/variables/change",
+                            "subitems": []
+                        },
+                        {
+                            "name": "var",
+                            "path": "/blocks/variables/var",
+                            "subitems": []
+                        }
+                    ]
+                },
+                {
+                    "name": "Math",
+                    "path": "/blocks/math",
+                    "subitems": []
+                },
+                {
+                    "name": "JavaScript blocks",
+                    "path": "/blocks/javascript-blocks",
+                    "subitems": []
+                },
+                {
+                    "name": "Custom blocks",
+                    "path": "/blocks/custom",
+                    "subitems": []
+                }
+            ]
+        },
+        {
+            "name": "Python",
+            "path": "/python",
+            "subitems": [
+                {
+                    "name": "Calling",
+                    "path": "/python/call",
+                    "subitems": []
+                },
+                {
+                    "name": "Sequencing",
+                    "path": "/python/sequence",
+                    "subitems": []
+                },
+                {
+                    "name": "Variables",
+                    "path": "/python/variables",
+                    "subitems": []
+                },
+                {
+                    "name": "Operators",
+                    "path": "/python/operators",
+                    "subitems": []
+                },
+                {
+                    "name": "Statements",
+                    "path": "/python/statements",
+                    "subitems": []
+                },
+                {
+                    "name": "Functions",
+                    "path": "/python/functions",
+                    "subitems": []
+                },
+                {
+                    "name": "Classes",
+                    "path": "/python/classes",
+                    "subitems": []
+                }
+            ]
+        },
+        {
+            "name": "JavaScript",
+            "path": "/javascript",
+            "subitems": [
+                {
+                    "name": "Calling",
+                    "path": "/javascript/call",
+                    "subitems": []
+                },
+                {
+                    "name": "Sequencing",
+                    "path": "/javascript/sequence",
+                    "subitems": []
+                },
+                {
+                    "name": "Variables",
+                    "path": "/javascript/variables",
+                    "subitems": []
+                },
+                {
+                    "name": "Operators",
+                    "path": "/javascript/operators",
+                    "subitems": []
+                },
+                {
+                    "name": "Statements",
+                    "path": "/javascript/statements",
+                    "subitems": []
+                },
+                {
+                    "name": "Functions",
+                    "path": "/javascript/functions",
+                    "subitems": []
+                },
+                {
+                    "name": "Types",
+                    "path": "/javascript/types",
+                    "subitems": []
+                },
+                {
+                    "name": "Classes",
+                    "path": "/javascript/classes",
+                    "subitems": []
+                },
+                {
+                    "name": "Interfaces",
+                    "path": "/javascript/interfaces",
+                    "subitems": []
+                },
+                {
+                    "name": "Generics",
+                    "path": "/javascript/generics",
+                    "subitems": []
+                }
+            ]
+        },
+        {
+            "name": "Types",
+            "path": "/types",
+            "subitems": [
+                {
+                    "name": "Number",
+                    "path": "/types/number",
+                    "subitems": []
+                },
+                {
+                    "name": "String",
+                    "path": "/types/string",
+                    "subitems": []
+                },
+                {
+                    "name": "Boolean",
+                    "path": "/types/boolean",
+                    "subitems": []
+                },
+                {
+                    "name": "Array",
+                    "path": "/types/array",
+                    "subitems": []
+                },
+                {
+                    "name": "Function",
+                    "path": "/types/function",
+                    "subitems": []
+                }
+            ]
+        },
+        {
+            "name": "Developers",
+            "path": "",
+            "subitems": [
+                {
+                    "name": "Command Line Interface",
+                    "path": "/cli",
+                    "subitems": []
+                },
+                {
+                    "name": "Visual Studio Code support",
+                    "path": "/code",
+                    "subitems": []
+                },
+                {
+                    "name": "Blocks Embed",
+                    "path": "/blocks-embed",
+                    "subitems": []
+                }
+            ]
+        },
+        {
+            "name": "Getting Started",
+            "path": "/getting-started",
+            "subitems": [
+                {
+                    "name": "Try",
+                    "path": "/getting-started/try",
+                    "subitems": []
+                },
+                {
+                    "name": "Use",
+                    "path": "/getting-started/use",
+                    "subitems": []
+                }
+            ]
+        },
+        {
+            "name": "Tutorials",
+            "path": "/tutorials",
+            "subitems": [
+                {
+                    "name": "Wake Up!",
+                    "path": "/pxt-ev3/tutorials/wake-up",
+                    "subitems": []
+                },
+                {
+                    "name": "Make An Animation",
+                    "path": "/pxt-ev3/tutorials/make-an-animation",
+                    "subitems": []
+                },
+                {
+                    "name": "What Animal Am I?",
+                    "path": "/pxt-ev3/tutorials/what-animal-am-i",
+                    "subitems": []
+                },
+                {
+                    "name": "Music Brick",
+                    "path": "/pxt-ev3/tutorials/music-brick",
+                    "subitems": []
+                },
+                {
+                    "name": "Run Motors",
+                    "path": "/pxt-ev3/tutorials/run-motors",
+                    "subitems": []
+                },
+                {
+                    "name": "Tank ZigZag",
+                    "path": "/pxt-ev3/tutorials/tank-zigzag",
+                    "subitems": []
+                },
+                {
+                    "name": "Touch to Run",
+                    "path": "/pxt-ev3/tutorials/touch-to-run",
+                    "subitems": []
+                },
+                {
+                    "name": "Touch Sensor Values",
+                    "path": "/pxt-ev3/tutorials/touch-sensor-values",
+                    "subitems": []
+                },
+                {
+                    "name": "What Color?",
+                    "path": "/pxt-ev3/tutorials/what-color",
+                    "subitems": []
+                },
+                {
+                    "name": "Line Following",
+                    "path": "/pxt-ev3/tutorials/line-following",
+                    "subitems": []
+                },
+                {
+                    "name": "Red Light, Green Light",
+                    "path": "/pxt-ev3/tutorials/redlight-greenlight",
+                    "subitems": []
+                },
+                {
+                    "name": "Reflected Light Measure",
+                    "path": "/pxt-ev3/tutorials/reflected-light-measure",
+                    "subitems": []
+                },
+                {
+                    "name": "Reflected Light Calibration",
+                    "path": "/pxt-ev3/tutorials/reflected-light-calibration",
+                    "subitems": []
+                },
+                {
+                    "name": "Object Near?",
+                    "path": "/pxt-ev3/tutorials/object-near",
+                    "subitems": []
+                },
+                {
+                    "name": "Security Alert",
+                    "path": "/pxt-ev3/tutorials/security-alert",
+                    "subitems": []
+                }
+            ]
+        },
+        {
+            "name": "Coding",
+            "path": "/coding",
+            "subitems": [
+                {
+                    "name": "Autonomous Parking",
+                    "path": "/coding/autonomous-parking",
+                    "subitems": []
+                },
+                {
+                    "name": "Object Detection",
+                    "path": "/coding/object-detection",
+                    "subitems": []
+                },
+                {
+                    "name": "Line Detection",
+                    "path": "/coding/line-detection",
+                    "subitems": []
+                }
+            ]
+        },
+        {
+            "name": "Design Engineering",
+            "path": "/design-engineering",
+            "subitems": [
+                {
+                    "name": "Make It Move Without Wheels",
+                    "path": "/design-engineering/make-it-move",
+                    "subitems": []
+                },
+                {
+                    "name": "Make It Smarter and Faster",
+                    "path": "/design-engineering/make-it-smarter",
+                    "subitems": []
+                },
+                {
+                    "name": "Make a System that Communicates",
+                    "path": "/design-engineering/make-it-communicate",
+                    "subitems": []
+                }
+            ]
+        },
+        {
+            "name": "Maker",
+            "path": "/maker",
+            "subitems": [
+                {
+                    "name": "Make a Sound Machine",
+                    "path": "/maker/sound-machine",
+                    "subitems": []
+                },
+                {
+                    "name": "Make a Security Gadget",
+                    "path": "/maker/security-gadget",
+                    "subitems": []
+                }
+            ]
+        },
+        {
+            "name": "FLL / City Shaper",
+            "path": "/pxt-ev3/tutorials/city-shaper",
+            "subitems": [
+                {
+                    "name": "Crane Mission / Robot 1",
+                    "path": "/pxt-ev3/tutorials/city-shaper/robot-1",
+                    "subitems": []
+                },
+                {
+                    "name": "Crane Mission / Robot 2",
+                    "path": "/pxt-ev3/tutorials/city-shaper/robot-2",
+                    "subitems": []
+                },
+                {
+                    "name": "Turn with Gyro",
+                    "path": "https://youtu.be/I7ncuXAfBwk",
+                    "subitems": []
+                },
+                {
+                    "name": "Moving with Gyro",
+                    "path": "https://youtu.be/ufiOPvW37xc",
+                    "subitems": []
+                },
+                {
+                    "name": "Line following with 1 color sensor",
+                    "path": "https://youtu.be/_LeduyKQVjg",
+                    "subitems": []
+                },
+                {
+                    "name": "Proportional line following with 1 color sensor",
+                    "path": "https://youtu.be/-AirqwC9DL4",
+                    "subitems": []
+                },
+                {
+                    "name": "Proportional line following with 2 color sensors",
+                    "path": "https://youtu.be/QWOflBuu9Oo",
+                    "subitems": []
+                }
+            ]
+        }
+    ],
+    "id": "ev3",
+    "title": "BrickCode for EV3",
+    "name": "BrickCode",
+    "description": "Community-maintained fork of the MakeCode Blocks / JavaScript code editor for the LEGO® MINDSTORMS® Education EV3.",
+    "htmlDocIncludes": {}
+}

@@ -1,0 +1,31 @@
+{
+    "packages": {
+        "approvedRepoLib": {
+            "theb0nny/pxt-automation": {
+                "tags": [ "Control" ],
+                "preferred": true
+            },
+            "theb0nny/makecode-ev3-hitechnic-color-sensor-v2": {
+                "tags": [ "Sensors" ],
+                "preferred": true
+            }
+        }
+    },
+    "galleries": {
+        "Getting Started": "getting-started",
+        "Tutorial Videos": "videos",
+        "Brick Tutorials": "tutorials/brick",
+        "Motor Tutorials": "tutorials/motors",
+        "Touch Sensor Tutorials": "tutorials/touch-sensor",
+        "Color Sensor Tutorials": "tutorials/color-sensor",
+        "Ultrasonic Sensor Tutorials": "tutorials/ultrasonic-sensor",
+        "Gyro Tutorials": "tutorials/gyro",
+        "Infrared Sensor Tutorials": "tutorials/infrared-sensor",
+        "Design Engineering": "design-engineering",
+        "Coding": "coding",
+        "Maker": "maker"
+    },
+    "electronManifest": {
+        "latest": "v1.2.26"
+    }
+}

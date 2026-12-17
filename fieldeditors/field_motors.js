@@ -1,0 +1,206 @@
+"use strict";
+/// <reference path="../node_modules/pxt-core/localtypings/pxtblockly.d.ts"/>
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.FieldMotors = void 0;
+const pxtblockly = pxt.blocks.requirePxtBlockly();
+const Blockly = pxt.blocks.requireBlockly();
+class FieldMotors extends pxtblockly.FieldImages {
+    //public shouldSort_: boolean;
+    constructor(text, options, validator) {
+        super(text, options, validator);
+        this.isFieldCustom_ = true;
+        this.columns_ = parseInt(options.columns) || 4;
+        this.width_ = parseInt(options.width) || 400;
+        //this.shouldSort_ = options.sort;
+        this.addLabel_ = true;
+    }
+    render_() {
+        if (this.addLabel_) {
+            this.renderSelectedText_();
+            this.positionBorderRect_();
+        }
+        else {
+            super.render_();
+        }
+    }
+    /** Renders the selected option, which must be text. */
+    renderSelectedText_() {
+        // Retrieves the selected option to display through getText_.
+        this.getTextContent().nodeValue = this.getDisplayText_();
+        const textElement = this.getTextElement();
+        Blockly.utils.dom.addClass(textElement, 'blocklyDropdownText');
+        textElement.setAttribute('text-anchor', 'start');
+        // Height and width include the border rect.
+        const hasBorder = !!this.borderRect_;
+        const height = Math.max(hasBorder ? this.getConstants().FIELD_DROPDOWN_BORDER_RECT_HEIGHT : 0, this.getConstants().FIELD_TEXT_HEIGHT);
+        const textWidth = Blockly.utils.dom.getFastTextWidth(this.getTextElement(), this.getConstants().FIELD_TEXT_FONTSIZE, this.getConstants().FIELD_TEXT_FONTWEIGHT, this.getConstants().FIELD_TEXT_FONTFAMILY);
+        const xPadding = hasBorder
+            ? this.getConstants().FIELD_BORDER_RECT_X_PADDING
+            : 0;
+        let arrowWidth = 0;
+        if (this.getSvgArrow()) {
+            arrowWidth = this.positionSVGArrow_(textWidth + xPadding, height / 2 - this.getConstants().FIELD_DROPDOWN_SVG_ARROW_SIZE / 2);
+        }
+        this.size_.width = textWidth + arrowWidth + xPadding * 2;
+        this.size_.height = height;
+        this.positionTextElement_(xPadding, textWidth);
+    }
+    positionSVGArrow_(x, y) {
+        const svgArrow = this.getSvgArrow();
+        if (!svgArrow) {
+            return 0;
+        }
+        const block = this.getSourceBlock();
+        const hasBorder = !!this.borderRect_;
+        const xPadding = hasBorder
+            ? this.getConstants().FIELD_BORDER_RECT_X_PADDING
+            : 0;
+        const textPadding = this.getConstants().FIELD_DROPDOWN_SVG_ARROW_PADDING;
+        const svgArrowSize = this.getConstants().FIELD_DROPDOWN_SVG_ARROW_SIZE;
+        const arrowX = block.RTL ? xPadding : x + textPadding;
+        svgArrow.setAttribute('transform', 'translate(' + arrowX + ',' + y + ')');
+        return svgArrowSize + textPadding;
+    }
+    // This hack exists because svgArrow is private in Blockly's field dropdown.
+    // It should always be the last image element in the field group
+    getSvgArrow() {
+        if (this.fieldGroup_) {
+            const children = this.fieldGroup_.children;
+            let lastImage;
+            for (let i = 0; i < children.length; i++) {
+                if (children.item(i).tagName.toLowerCase() === "image") {
+                    lastImage = children.item(i);
+                }
+            }
+            return lastImage;
+        }
+        return undefined;
+    }
+    /**
+     * Create a dropdown menu under the text.
+     * @private
+     */
+    showEditor_(e) {
+        this.setOpeningPointerCoords(e);
+        // If there is an existing drop-down we own, this is a request to hide the drop-down.
+        if (Blockly.DropDownDiv.hideIfOwner(this)) {
+            return;
+        }
+        let sourceBlock = this.sourceBlock_;
+        // If there is an existing drop-down someone else owns, hide it immediately and clear it.
+        Blockly.DropDownDiv.hideWithoutAnimation();
+        Blockly.DropDownDiv.clearContent();
+        // Populate the drop-down with the icons for this field.
+        let dropdownDiv = Blockly.DropDownDiv.getContentDiv();
+        let contentDiv = document.createElement('div');
+        // Accessibility properties
+        dropdownDiv.setAttribute('class', 'blocklyDropDownMotorsContent');
+        contentDiv.setAttribute('role', 'menu');
+        contentDiv.setAttribute('aria-haspopup', 'true');
+        contentDiv.setAttribute('class', 'blocklyMotorsFieldOptions');
+        this.addPointerListener(dropdownDiv);
+        this.addKeyDownHandler(contentDiv);
+        const options = this.getOptions();
+        // if (this.shouldSort_) options.sort();
+        let rowIndex = 0;
+        let row = this.createRow(rowIndex);
+        for (let i = 0; i < options.length; i++) {
+            const content = options[i][0]; // Human-readable text or image.
+            const value = options[i][1]; // Language-neutral value.
+            // Icons with the type property placeholder take up space but don't have any functionality
+            // Use for special-case layouts
+            if (content.type == 'placeholder') {
+                let placeholder = document.createElement('span');
+                placeholder.setAttribute('class', 'blocklyDropDownPlaceholder');
+                placeholder.style.width = content.width + 'px';
+                placeholder.style.height = content.height + 'px';
+                contentDiv.appendChild(placeholder);
+                continue;
+            }
+            const buttonContainer = document.createElement('div');
+            buttonContainer.setAttribute('class', 'blocklyDropDownButtonContainer');
+            let button = document.createElement('div');
+            button.setAttribute('id', ':' + i); // For aria-activedescendant
+            button.setAttribute('role', 'menuitem');
+            button.setAttribute('aria-selected', 'false');
+            button.setAttribute('class', 'blocklyDropDownButton');
+            button.title = content.alt;
+            if (this.columns_) {
+                button.style.width = ((this.width_ / this.columns_) - 8) + 'px';
+                //button.style.height = ((this.width_ / this.columns_) - 8) + 'px';
+            }
+            else {
+                button.style.width = content.width + 'px';
+                button.style.height = content.height + 'px';
+            }
+            let backgroundColor = sourceBlock.getColour();
+            if (value == this.getValue()) {
+                // This icon is selected, show it in a different colour
+                backgroundColor = sourceBlock.getColourTertiary();
+                button.setAttribute('aria-selected', 'true');
+                this.activeDescendantIndex = i;
+                contentDiv.setAttribute('aria-activedescendant', button.id);
+                button.setAttribute('class', `blocklyDropDownButton ${this.openingPointerCoords ? "blocklyDropDownButtonHover" : "blocklyDropDownButtonFocus"}`);
+            }
+            button.style.backgroundColor = backgroundColor;
+            button.style.borderColor = sourceBlock.getColourTertiary();
+            Blockly.browserEvents.bind(button, 'click', this, () => this.buttonClickAndClose_(value));
+            Blockly.browserEvents.bind(button, 'pointermove', this, () => {
+                if (this.pointerMoveTriggeredByUser()) {
+                    this.gridItems.forEach(button => button.setAttribute('class', 'blocklyDropDownButton'));
+                    this.activeDescendantIndex = i;
+                    button.setAttribute('class', 'blocklyDropDownButton blocklyDropDownButtonHover');
+                    contentDiv.setAttribute('aria-activedescendant', button.id);
+                }
+            });
+            Blockly.browserEvents.bind(button, 'pointerout', this, () => {
+                if (this.pointerOutTriggeredByUser()) {
+                    button.setAttribute('class', 'blocklyDropDownButton');
+                    contentDiv.removeAttribute('aria-activedescendant');
+                    this.activeDescendantIndex = undefined;
+                }
+            });
+            let buttonImg = document.createElement('img');
+            buttonImg.src = content.src;
+            //buttonImg.alt = icon.alt;
+            // Upon click/touch, we will be able to get the clicked element as e.target
+            // Store a data attribute on all possible click targets so we can match it to the icon.
+            button.setAttribute('data-value', value);
+            buttonImg.setAttribute('data-value', value);
+            button.appendChild(buttonImg);
+            if (this.addLabel_) {
+                const buttonText = this.createTextNode_(content.alt);
+                buttonText.setAttribute('data-value', value);
+                button.appendChild(buttonText);
+            }
+            this.gridItems.push(button);
+            buttonContainer.appendChild(button);
+            row.append(buttonContainer);
+            if (row.childElementCount === this.columns_) {
+                contentDiv.appendChild(row);
+                row = this.createRow(++rowIndex);
+            }
+        }
+        if (row.childElementCount) {
+            contentDiv.appendChild(row);
+        }
+        contentDiv.style.width = this.width_ + 'px';
+        contentDiv.style.display = 'flex';
+        contentDiv.style.flexWrap = "wrap";
+        contentDiv.style.alignItems = 'stretch';
+        dropdownDiv.appendChild(contentDiv);
+        Blockly.DropDownDiv.setColour(sourceBlock.getColour(), sourceBlock.getColourTertiary());
+        // Position based on the field position.
+        Blockly.DropDownDiv.showPositionedByField(this, this.onHideCallback.bind(this));
+        contentDiv.focus();
+        // Update colour to look selected.
+        this.savedPrimary_ = sourceBlock === null || sourceBlock === void 0 ? void 0 : sourceBlock.getColour();
+        if (sourceBlock === null || sourceBlock === void 0 ? void 0 : sourceBlock.isShadow()) {
+            sourceBlock.setColour(sourceBlock.style.colourTertiary);
+        }
+        else if (this.borderRect_) {
+            this.borderRect_.setAttribute('fill', sourceBlock.style.colourTertiary);
+        }
+    }
+}
+exports.FieldMotors = FieldMotors;
